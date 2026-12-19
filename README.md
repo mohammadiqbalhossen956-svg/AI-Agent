@@ -25,4 +25,5 @@ Cost Efficiency: Clients achieve 60% greater administrative efficiency while min
 Built by MOHAMMAD IQBAL HOSSEN (Zishan).
 
 
-Interested in a secure, AI powered automation strategy? Connect via [SovereignAutoAI] or email [contact@sovereignautoai.top].
+Interested in a secure, AI-powered automation strategy? Connect via [SovereignAutoAI](https://sovereignautoai.framer.website) or email [contact@sovereignautoai.top](mailto:contact@sovereignautoai.top).
+
