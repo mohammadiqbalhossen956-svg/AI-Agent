@@ -1,4 +1,4 @@
-SovereignAuto.ai — CRM Lead Management AI Agent (Privacy-First)
+SovereignAuto.ai — AI CRM Lead Management Agent (Privacy-First)
 
 This repository serves as the core infrastructure for SovereignAuto.ai. We build specialized AI agents that automate CRM lead management for small and medium-sized enterprises (SMEs) in the DACH region (Germany, Austria, Switzerland), with a primary focus on data sovereignty and GDPR compliance.
 
